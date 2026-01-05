@@ -1,0 +1,19 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-dark-400 text-gray-100 font-sans antialiased;
+  }
+}
+
+@layer components {
+  .stat-card {
+    @apply bg-dark-300 rounded-2xl p-6 border border-dark-200;
+  }
+  
+  .chart-card {
+    @apply bg-dark-300 rounded-2xl p-6 border border-dark-200;
+  }
+}
