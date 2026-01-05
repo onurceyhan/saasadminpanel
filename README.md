@@ -2,6 +2,10 @@
 
 A modern, feature-rich admin dashboard built with Vue 3, featuring beautiful dark theme UI, interactive charts, and comprehensive data management capabilities.
 
+## 🔗 Live Demo
+
+**[👉 View Live Demo](https://saasadminpanel-three.vercel.app)** ⭐
+
 ![Vue.js](https://img.shields.io/badge/Vue.js-3.5-4FC08D?style=flat-square&logo=vue.js&logoColor=white)
 ![Vite](https://img.shields.io/badge/Vite-7.2-646CFF?style=flat-square&logo=vite&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-3.4-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white)
