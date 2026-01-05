@@ -180,9 +180,8 @@ Contributions, issues, and feature requests are welcome!
 ## 👨‍💻 Author
 
 **Your Name**
-- GitHub: [@yourusername](https://github.com/yourusername)
-- LinkedIn: [Your Name](https://linkedin.com/in/yourprofile)
-- Portfolio: [yourwebsite.com](https://yourwebsite.com)
+- GitHub: [@onurceyhan](https://github.com/onurceyhan)
+- LinkedIn: [Onur Ceyhan](https://linkedin.com/in/onur-ceyhan)
 
 ## ⭐ Show Your Support
 
